@@ -1,0 +1,23 @@
+[project]
+name = "support-tickets-extractor"
+version = "0.1.0"
+description = "Structured extraction of support tickets via Gemini 2.5 Flash with LangChain and Pydantic v2"
+requires-python = ">=3"
+readme = "README.md"
+dependencies = [
+    "langchain==0.3.26",
+    "langchain-google-genai>=2.0.0",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0.1",
+    "inquirer>=3.4.0",
+    "rich>=13.9.4",
+]
+
+[project.scripts]
+tickets-extract = "src.cli:main"
+tickets-extract-interactive = "src.interactive_cli:main_cli"
+
+[tool.ruff]
+line-length = 100
+
+
